@@ -1,0 +1,21 @@
+Block  Woerter        Basis   vorsichtig
+    1      239         61 s         87 s
+    2       80         26 s         38 s
+    3      207         74 s        106 s
+    4       77         27 s         40 s
+    5      137         48 s         69 s
+    6      776        235 s        341 s
+    7       90         27 s         38 s
+    8       80         30 s         44 s
+    9      111         35 s         50 s
+   10      112         40 s         57 s
+   11      120         43 s         62 s
+   12      199         51 s         71 s
+   13       31          8 s         12 s
+Summe     2259     11.8 min     16.9 min
+Basis: ohne KSE-G 11.1 min; ohne KSE-G und Quellenwahl 10.6 min
+vorsichtig: ohne KSE-G 15.9 min; ohne KSE-G und Quellenwahl 15.3 min
+Basis: ausklappbarer Datenschutztext (157 Woerter), falls vollstaendig gelesen: +38 s
+Basis: Block 10 (KSE-G) allein 40 s (Kalibrierung: laut Kemper et al., 2012, S. 19, 'deutlich weniger als eine Minute')
+vorsichtig: ausklappbarer Datenschutztext (157 Woerter), falls vollstaendig gelesen: +52 s
+vorsichtig: Block 10 (KSE-G) allein 57 s (Kalibrierung: laut Kemper et al., 2012, S. 19, 'deutlich weniger als eine Minute')

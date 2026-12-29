@@ -1,0 +1,65 @@
+
+========================================================================
+1) A-priori-N fuer r = .30 (Fisher-z), alpha = .05, Power = .80
+========================================================================
+2-seitig: N = 84.93 -> aufgerundet 85
+1-seitig: N = 67.53 -> aufgerundet 68
+Monte-Carlo-Kontrolle, rho = .30, N = 85, zweiseitig: Power = 0.808
+
+========================================================================
+2) Sensitivitaet: kleinstes nachweisbares r (Power .80)
+========================================================================
+N = 85, 2-seitig: r_min = 0.300
+N = 85, 1-seitig: r_min = 0.268
+N = 70, 2-seitig: r_min = 0.330
+N = 70, 1-seitig: r_min = 0.295
+
+========================================================================
+2b) Sensitivitaet multiple Regression (H4/H5): 1 Praediktor getestet, 7 im Modell
+========================================================================
+N = 85: F-Test (zweiseitig aequivalent) f2_min = 0.095 (partielles r = 0.294); einseitiger t-Test f2_min = 0.074 (partielles r = 0.263)
+N = 70: F-Test (zweiseitig aequivalent) f2_min = 0.116 (partielles r = 0.322); einseitiger t-Test f2_min = 0.090 (partielles r = 0.288)
+Power bei N = 85, f2 = 0.02: F-Test = 0.251, einseitiger t-Test = 0.362
+Power bei N = 85, f2 = 0.15: F-Test = 0.941, einseitiger t-Test = 0.971
+
+========================================================================
+3) H1: Binomialtest gegen p0 = .50 (einseitig)
+========================================================================
+N = 85: kritischer Wert k >= 51 (60.0%), tatsaechliches alpha = 0.041
+   Power bei wahrem Anteil 0.600: 0.547
+   Power bei wahrem Anteil 0.650: 0.860
+   Power bei wahrem Anteil 0.682: 0.957
+N = 70: kritischer Wert k >= 43 (61.4%), tatsaechliches alpha = 0.036
+   Power bei wahrem Anteil 0.600: 0.455
+   Power bei wahrem Anteil 0.650: 0.775
+   Power bei wahrem Anteil 0.682: 0.909
+
+========================================================================
+4) H2: einseitiger Test H0 rho >= .30 (Fisher-z)
+========================================================================
+N = 85, wahres rho = 0.00: Power = 0.877
+N = 85, wahres rho = 0.10: Power = 0.598
+N = 85, wahres rho = 0.15: Power = 0.417
+N = 70, wahres rho = 0.00: Power = 0.813
+N = 70, wahres rho = 0.10: Power = 0.527
+N = 70, wahres rho = 0.15: Power = 0.364
+
+========================================================================
+5) H3: Simulation Wilcoxon (je 2 Paare pro Typ), 5000 Replikationen
+========================================================================
+N = 85, Trefferquote Lob 0.85 vs. neutral 0.70: Power = 0.949
+N = 85, Trefferquote Lob 0.80 vs. neutral 0.60: Power = 0.985
+N = 85, Trefferquote Lob 0.75 vs. neutral 0.50: Power = 0.998
+N = 70, Trefferquote Lob 0.85 vs. neutral 0.70: Power = 0.900
+N = 70, Trefferquote Lob 0.80 vs. neutral 0.60: Power = 0.966
+N = 70, Trefferquote Lob 0.75 vs. neutral 0.50: Power = 0.990
+Szenario 0.85/0.70: mittlere Trefferquote 0.811 vs. 0.669, d_z = 0.353
+Szenario 0.80/0.60: mittlere Trefferquote 0.761 vs. 0.583, d_z = 0.419
+Szenario 0.75/0.50: mittlere Trefferquote 0.714 vs. 0.500, d_z = 0.487
+
+========================================================================
+6) E1: Steiger-Test, Monte-Carlo (zweiseitig), 5000 Replikationen
+========================================================================
+Typ-I-Fehler-Kontrolle (r_jk = r_jh = .25, r_kh = .15, N = 85): 0.044
+r_jk = 0.4, r_jh = 0.15, r_kh = .15, N = 85: Power = 0.457
+r_jk = 0.45, r_jh = 0.1, r_kh = .15, N = 85: Power = 0.758

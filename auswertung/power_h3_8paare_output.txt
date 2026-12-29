@@ -1,0 +1,13 @@
+H3: Simulation Wilcoxon (je 4 Paare pro Ton), 5000 Replikationen
+N = 85, Trefferquote Lob 0.85 vs. neutral 0.70: Power = 0.999
+N = 85, Trefferquote Lob 0.80 vs. neutral 0.60: Power = 1.000
+N = 85, Trefferquote Lob 0.75 vs. neutral 0.50: Power = 1.000
+N = 85, Trefferquote Lob 0.90 vs. neutral 0.85: Power = 0.650
+N = 70, Trefferquote Lob 0.85 vs. neutral 0.70: Power = 0.995
+N = 70, Trefferquote Lob 0.80 vs. neutral 0.60: Power = 0.999
+N = 70, Trefferquote Lob 0.75 vs. neutral 0.50: Power = 1.000
+N = 70, Trefferquote Lob 0.90 vs. neutral 0.85: Power = 0.582
+Szenario 0.85/0.70: mittlere Trefferquote 0.812 vs. 0.669, d_z = 0.494, Anteil Differenz 0 = 0.359
+Szenario 0.80/0.60: mittlere Trefferquote 0.761 vs. 0.583, d_z = 0.586, Anteil Differenz 0 = 0.306
+Szenario 0.75/0.50: mittlere Trefferquote 0.714 vs. 0.500, d_z = 0.684, Anteil Differenz 0 = 0.269
+Szenario 0.90/0.85: mittlere Trefferquote 0.866 vs. 0.812, d_z = 0.222, Anteil Differenz 0 = 0.488
